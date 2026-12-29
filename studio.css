@@ -1,0 +1,197 @@
+:root {
+  color-scheme: dark;
+  --black:#000;
+  --paper:#f4f5f2;
+  --silver:#bfc3c0;
+  --emerald:#30de80;
+  --bar:clamp(86px,7.1vw,116px);
+  --deep:#0d663a;
+  --edge:clamp(24px,5.8vw,116px);
+  --page:1664px;
+  --serif:"Times New Roman", Times, serif;
+  background:var(--black);
+  color:var(--paper);
+  font:400 16px/1.5 "Segoe UI","Helvetica Neue",Arial,sans-serif;
+  scroll-behavior:smooth;
+}
+* {box-sizing:border-box}
+body,h1,h2,h3,p {margin:0}
+body {overflow-wrap:break-word}
+img {display:block;max-width:100%;height:auto}
+a,button {color:inherit;text-decoration:none;-webkit-tap-highlight-color:#35e48633;touch-action:manipulation}
+button {font:inherit;cursor:pointer;border:0;background:none}
+a:focus-visible,button:focus-visible {outline:2px solid var(--emerald);outline-offset:6px}
+::selection {color:var(--black);background:var(--emerald)}
+.shell {width:min(calc(100% - 2 * var(--edge)),var(--page));margin-inline:auto}
+.icon {width:1.07em;height:1.07em;fill:none;stroke:currentColor;stroke-width:1.65;flex:none}
+.skip {position:fixed;top:12px;left:12px;z-index:10;transform:translateY(-180%);background:var(--emerald);color:#000;padding:12px 20px}
+.skip:focus {transform:none}
+
+/* Masthead */
+header, nav, nav a, .out, .top, .signature {display:flex;align-items:center}
+header.shell {
+  position:sticky;top:0;z-index:3;width:100%;min-height:var(--bar);
+  padding-inline:max(var(--edge),calc((100% - var(--page)) / 2));
+  background:rgb(0 0 0 / .96);gap:clamp(50px,7vw,124px);
+}
+header.scrolled {box-shadow:0 1px #193025}
+.mark {width:clamp(48px,4.4vw,74px);flex:none;display:block}
+header a, footer a {min-height:44px;transition:color .22s ease}
+.links {gap:clamp(26px,3.35vw,68px);color:var(--silver)}
+.links a {position:relative;font-size:clamp(.98rem,1.15vw,1.25rem);letter-spacing:.015em}
+.links [aria-current] {color:var(--paper)}
+.links [aria-current]::before {content:"";width:7px;height:7px;position:absolute;left:-16px;background:var(--emerald);border-radius:50%}
+.out,.top {gap:9px}
+.out .icon {color:var(--emerald);width:.94em;height:.94em}
+.languages {margin-left:auto;margin-right:-12px;font-size:.93rem;font-weight:500;letter-spacing:.035em}
+.languages a {position:relative;justify-content:center;min-width:48px;color:#a5aba6}
+.languages a + a::before {content:"";width:1px;height:14px;background:#4c544d;position:absolute;left:0;transform:skew(-17deg)}
+.languages [aria-current] {color:var(--emerald)}
+
+/* The image is an isolated object, confined to the right of the composition. */
+.hero {--height:clamp(410px,min(38vw,60svh),710px);position:relative;isolation:isolate;display:grid;align-items:center;min-height:var(--height)}
+.oak {position:absolute;pointer-events:none;z-index:-1;right:-1.8%;width:min(58%,calc(var(--height) * 1.22));top:50%;transform:translateY(-50%);mask-image:linear-gradient(90deg,transparent 0%,#0005 9%,#000 32%)}
+.oak img {width:100%}
+.identity {padding-bottom:2%;position:relative}
+.studio {display:flex;align-items:center;gap:15px;color:var(--emerald);font-size:clamp(1rem,1.26vw,1.4rem);letter-spacing:.025em}
+.thorn {width:3em;flex:none;margin-left:-2px}
+h1 {width:63%;margin:clamp(21px,1.8vw,36px) 0 0 -.6%;filter:drop-shadow(0 2px 8px #000b)}
+h1 img {width:100%}
+.cta {display:inline-flex;align-items:center;gap:clamp(32px,3vw,54px);min-height:56px;margin-top:clamp(32px,3.25vw,62px);padding:14px 25px 15px 28px;background:var(--emerald);color:#001008;font-size:clamp(1rem,1.24vw,1.26rem);font-weight:600;transition:background-color .2s,color .2s}
+.cta .icon {width:21px;height:21px}
+
+/* Games */
+.games {scroll-margin-top:var(--bar);padding-top:clamp(22px,2.5vw,48px);padding-bottom:clamp(70px,7.7vw,150px);outline:0}
+.section-title {display:flex;align-items:center;gap:clamp(22px,3vw,64px);margin-bottom:clamp(24px,2vw,38px)}
+h2,h3 {font-family:var(--serif);font-weight:400}
+h2 {font-size:clamp(3.2rem,5.45vw,6.4rem);line-height:1;letter-spacing:-.014em}
+.branch {display:block;flex:1 1 0;min-width:0;height:32px;color:var(--emerald)}
+.catalogue {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,2.8vw,60px)}
+.game {display:block;height:100%;scroll-margin-top:calc(var(--bar) + 8px)}
+.frame {position:relative;aspect-ratio:1.78;overflow:hidden;background:#07120c}
+.frame img {width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.25,1)}
+.afterglow .frame img {object-position:50% 31%}
+.corner {position:absolute;right:16px;top:16px;width:46px;aspect-ratio:1;display:grid;place-items:center;color:var(--paper);background:#000c;transition:background-color .25s,color .25s}
+.corner svg {width:22px;height:22px}
+.details {padding-top:clamp(22px,2vw,38px)}
+h3 {font-size:clamp(2rem,3.05vw,3.8rem);letter-spacing:-.012em;line-height:1.12;text-wrap:balance}
+.details p {color:var(--silver);font-size:clamp(1rem,1.13vw,1.3rem);line-height:1.5;margin-top:12px}
+#alder-status {display:flex;align-items:center;gap:10px}
+#alder-status::before {content:"";width:8px;height:8px;background:var(--emerald);border-radius:50%}
+.action {display:inline-flex;align-items:center;gap:11px;margin-top:clamp(20px,2vw,40px);border-bottom:1px solid var(--deep);padding-bottom:6px;color:var(--emerald);font-size:clamp(1.06rem,1.28vw,1.4rem);font-weight:500;transition:border-color .25s}
+small {display:block;color:#a6ada8;font-size:.93rem;line-height:1.5;margin-top:13px}
+footer {background:linear-gradient(110deg,#092618,#03170d 50%,#051e11);border-top:1px solid #145332}
+footer .shell {display:flex;align-items:center;gap:clamp(36px,5vw,112px);padding-block:clamp(36px,3.9vw,76px)}
+.signature {gap:24px;margin-right:auto}
+.signature img:first-child {width:54px}
+.signature img:last-child {width:clamp(150px,15vw,285px)}
+footer a {font-size:1.06rem}
+.top .down {transform:rotate(180deg);color:var(--emerald)}
+
+/* Screenshot viewer */
+html:has(dialog[open]) {overflow:hidden;scrollbar-gutter:stable}
+dialog {margin:auto;padding:0;border:none;background:transparent;color:var(--paper);width:min(93vw,1440px);max-width:none;max-height:96dvh}
+dialog::backdrop {background:#000e}
+.viewer {background:#020704}
+.viewer-bar {display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px 12px 10px 24px}
+.viewer-bar p {font:1.7rem/1.15 var(--serif)}
+.viewer-bar span {color:var(--emerald);font:400 .94rem/1.4 "Segoe UI",Arial,sans-serif;display:inline-block;margin-left:18px}
+.viewer button {width:48px;height:48px;display:grid;place-items:center}
+.viewer button .icon {width:24px;height:24px}
+.viewer img {width:100%;object-fit:contain;max-height:calc(94dvh - 80px);background:#000}
+.out .icon,.cta .icon {transition:transform .22s}
+@media (hover:hover) {
+  header a:hover, footer a:hover, .viewer button:hover {color:var(--emerald)}
+  .out:hover .icon {transform:translate(2px,-2px)}
+  .cta:hover {background:#8ff7b4}
+  .cta:hover .down {transform:translateY(3px)}
+  .game:hover .frame img {transform:scale(1.045)}
+  .game:hover .action {border-color:currentColor}
+  .game:hover .corner {background:var(--emerald);color:#001008}
+}
+@media (max-width:1050px) {
+  :root {--edge:4.8vw}
+  .hero {min-height:44vw}
+  .oak {width:61%;right:-3%}
+  h1 {width:66%}
+  .cta {min-height:52px;margin-top:30px;padding:12px 24px}
+  .details p {min-height:3em}
+  #alder-status {align-items:flex-start}
+  #alder-status::before {margin-top:8px}
+  .corner {width:40px;right:12px;top:12px}
+}
+@media (max-width:760px) {
+  :root {--edge:6vw}
+  :root {--bar:78px}
+  header.shell {gap:6vw}
+  .mark {width:44px}
+  .links {gap:5vw}
+  .links a, footer a {font-size:.94rem}
+  .languages {font-size:.86rem}
+  .languages a {min-width:44px}
+  .home {display:none}
+  .links [aria-current] {color:var(--emerald)}
+  .links [aria-current]::before {display:none}
+  .hero {display:flex;flex-direction:column;justify-content:center;padding:6px 0 36px;min-height:0}
+  .oak {width:min(93vw,460px);position:relative;top:auto;right:auto;transform:none;mask-image:linear-gradient(180deg,#000 0%,#000 77%,transparent 100%)}
+  .identity {width:100%;display:flex;flex-direction:column;align-items:center;margin-top:max(-8.5vw,-46px);padding:0}
+  .studio {order:1;font-size:1rem;gap:0;letter-spacing:.01em}
+  .studio .thorn {display:none}
+  h1 {width:min(100%,540px);margin:0 0 15px}
+  .cta {order:2;margin-top:26px;min-width:min(210px,100%);justify-content:space-between}
+  .games {padding-block:28px 60px}
+  .branch {height:20px}
+  h2 {font-size:clamp(2.9rem,9vw,3.8rem)}
+  .catalogue {grid-template-columns:1fr;gap:48px}
+  .frame {aspect-ratio:1.6}
+  .details p {min-height:0;margin-top:9px;text-wrap:pretty}
+  h3 {font-size:clamp(1.85rem,7.6vw,2.6rem)}
+  small {font-size:.88rem}
+  .corner .icon {width:19px;height:19px}
+  footer .shell {gap:20px;flex-wrap:wrap;justify-content:space-between;padding-block:24px}
+  .signature {gap:15px}
+  .signature img:last-child {width:clamp(126px,29vw,190px)}
+  .signature img:first-child {width:42px}
+  .viewer-bar {padding:10px 8px 10px 16px}
+  .viewer-bar p {font-size:1.5rem}
+  .viewer-bar span {display:block;font-size:.86rem;margin:2px 0 0}
+}
+@media (max-width:520px) {
+  footer .shell {display:grid;grid-template-columns:1fr auto;gap:14px 20px}
+  .signature {grid-column:1/-1}
+  .signature img:last-child {width:min(50vw,210px)}
+  footer .out {justify-self:start}
+}
+@media (max-width:365px) {
+  header.shell {gap:15px}
+  .mark {width:38px}
+  .links {gap:13px}
+  .studio {font-size:.9rem}
+  .out, .top {gap:6px}
+}
+@media (max-height:500px) and (orientation:landscape) {
+  :root {--bar:62px}
+  .mark {width:38px}
+  header.shell {position:relative}
+  .game,.games {scroll-margin-top:0}
+  .hero {flex-direction:row-reverse;min-height:285px;justify-content:flex-end}
+  .oak {position:absolute;top:44%;transform:translateY(-50%);width:48%;right:-1%}
+  .identity {width:62%;margin:0;align-items:flex-start}
+  .studio {font-size:.9rem}
+  .identity .cta {min-width:0;min-height:46px}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .oak img {animation:light 1.2s ease-out both}
+  @keyframes light {from {opacity:.48} to {opacity:1}}
+  dialog[open] {animation:open .2s ease-out}
+  @keyframes open {from {opacity:0} to {opacity:1}}
+}
+@media (prefers-reduced-motion:reduce) {
+  :root {scroll-behavior:auto}
+  * {transition:none!important}
+}
+@media (forced-colors:active) {
+  .cta,.corner {border:2px solid ButtonText}
+  nav [aria-current] {text-decoration:underline}
+  h1,.mark,.signature {background:#000;forced-color-adjust:none}
+}

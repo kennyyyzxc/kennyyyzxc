@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; frame-src 'none'; worker-src 'none'; font-src 'none'; media-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="DEADKENNY — Независимая игровая студия. Afterglow: Огни района, Alder Creek.">
+  <title>DEADKENNY — Независимая игровая студия</title>
+  <link rel="alternate" hreflang="ru" href="./index.html">
+  <link rel="alternate" hreflang="en" href="./en.html">
+  <link rel="icon" type="image/svg+xml" href="./avatar.svg">
+  <link rel="stylesheet" href="./studio.css">
+  <script defer src="./studio.js"></script>
+</head>
+<body id="studio">
+  <a class="skip" href="#games">Перейти к играм</a>
+  <header class="shell">
+    <a class="mark" href="#studio" aria-label="DEADKENNY · В начало"><img width="432" height="516" src="./logo.svg" alt=""></a>
+    <nav class="links" aria-label="Навигация">
+      <a class="home" href="#studio" aria-current="location">Студия</a>
+      <a href="#games">Игры</a>
+      <a href="https://github.com/kennyyyzxc" class="out" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg></a>
+    </nav>
+    <nav class="languages" aria-label="Язык">
+      <a href="./index.html" hreflang="ru" lang="ru" aria-label="Русский" aria-current="page">RU</a>
+      <a href="./en.html" hreflang="en" lang="en" aria-label="English">EN</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="title">
+      <picture class="oak" aria-hidden="true">
+        <source media="(max-width: 720px)" srcset="./tree-small.webp">
+        <img src="./tree.webp" width="1402" height="1122" alt="" fetchpriority="high">
+      </picture>
+      <div class="identity">
+        <p class="studio"><svg class="thorn" width="62" height="24" viewBox="0 0 62 24" aria-hidden="true"><path d="M0 12C20 11 27 11 33 8L52 0 36 9C32 12 51 11 62 12 46 13 39 13 32 16L13 24 29 15C34 12 11 13 0 12Z" fill="currentColor"/></svg>Независимая игровая студия</p>
+        <h1 id="title"><img width="928" height="124" src="./deadkenny.svg" alt="DEADKENNY"></h1>
+        <a href="#games" class="cta">Наши игры <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v21M3 13l9 9 9-9"/></svg></a>
+      </div>
+    </section>
+
+    <section id="games" class="games shell" aria-labelledby="games-title" tabindex="-1">
+      <div class="section-title">
+        <h2 id="games-title">Игры</h2>
+        <svg class="branch" viewBox="0 0 640 32" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 16C207 15 488 15 548 14.8Q560 15 593 0 578 8 571 13C568 15 613 15 640 16 602 17 579 16 565 18Q550 21 532 32 544 23 551 19C554 17 535 17 0 16Z" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="catalogue">
+        <article>
+          <a class="game afterglow" href="https://vkplay.ru/play/game/afterglow-ogni-rajona-53601/" target="_blank" rel="noopener noreferrer" aria-labelledby="afterglow-title release" aria-describedby="afterglow-copy store-note">
+            <div class="frame">
+              <img src="./afterglow.webp" width="928" height="692" alt="Бариста, гости и спящий кот в ночной кофейне">
+              <span class="corner"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg></span>
+            </div>
+            <div class="details">
+              <h3 id="afterglow-title" lang="ru">Afterglow: Огни района</h3>
+              <p id="afterglow-copy">Уютная мини-игра про ночную кофейню на рабочем столе.</p>
+              <div class="action" id="release">Скоро в VK Play <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg></div>
+              <small id="store-note">До публикации страница игры может быть недоступна.</small>
+            </div>
+          </a>
+        </article>
+        <article>
+          <a class="game alder" href="./alder-creek.webp" aria-labelledby="alder-title preview-link" aria-describedby="alder-status">
+            <div class="frame">
+              <img src="./alder-creek.webp" width="1280" height="720" alt="Дождливая улица Альдер-Крик между магазином Bramble &amp; Pine и закусочной Nightjar">
+              <span class="corner"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H3v6M15 3h6v6M9 21H3v-6m12 6h6v-6"/></svg></span>
+            </div>
+            <div class="details">
+              <h3 id="alder-title" lang="en">Alder Creek</h3>
+              <p id="alder-status">В разработке</p>
+              <div class="action" id="preview-link">Открыть кадр <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H3v6M15 3h6v6M9 21H3v-6m12 6h6v-6"/></svg></div>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">
+      <a class="signature" href="#studio" aria-label="DEADKENNY · В начало">
+        <img src="./logo.svg" width="432" height="516" alt="">
+        <img src="./deadkenny.svg" width="928" height="124" alt="DEADKENNY">
+      </a>
+      <a href="https://github.com/kennyyyzxc" class="out" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg></a>
+      <a class="top" href="#studio">Наверх <svg class="icon down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v21M3 13l9 9 9-9"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="still" aria-labelledby="preview-title">
+    <div class="viewer">
+      <div class="viewer-bar">
+        <p id="preview-title">Alder Creek <span>В разработке</span></p>
+        <button type="button" autofocus aria-label="Закрыть превью">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M3 3 21 21M3 21 21 3"/></svg>
+        </button>
+      </div>
+      <img src="./alder-creek.webp" width="1280" height="720" alt="Дождливая улица Альдер-Крик между магазином Bramble &amp; Pine и закусочной Nightjar">
+    </div>
+  </dialog>
+</body>
+</html>
