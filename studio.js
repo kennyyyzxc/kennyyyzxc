@@ -20,7 +20,7 @@
   addEventListener('pageshow', showLocation);
   showLocation();
 
-  const trigger = document.querySelector('.alder');
+  const trigger = document.querySelector('.planet');
   const dialog = document.getElementById('still');
   if (typeof dialog.showModal !== 'function') return;
   trigger.setAttribute('aria-haspopup', 'dialog');
